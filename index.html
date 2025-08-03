@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consulta el estatus de tu Beca Benito Juárez en línea. Verifica pagos, requisitos y fechas de dispersión.">
+    <meta name="keywords" content="estatus beca benito juárez, consulta beca benito juárez, beca benito juárez pagos, becas apoyo económico">
+    <title>Estatus Beca Benito Juárez | Consulta tu Beca en Línea</title>
+    <style>
+        /* Global Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header & Hero Section */
+        header {
+            background: linear-gradient(135deg, #006847, #009966); /* Green theme (Beca Benito Juárez colors) */
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 0;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #FFD700; /* Gold color for CTA */
+            color: #333;
+            padding: 12px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        /* Features Section */
+        .section {
+            padding: 60px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 32px;
+            color: #006847;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 10px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+            text-align: center;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .feature-card img {
+            width: 100%;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .feature-card h3 {
+            margin-bottom: 10px;
+            color: #006847;
+        }
+
+        /* FAQ Section */
+        .faq {
+            background: #e9f5f1;
+            padding: 60px 0;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .faq-item h3 {
+            margin-bottom: 10px;
+            color: #006847;
+        }
+
+        /* Footer */
+        footer {
+            background: #333;
+            color: white;
+            padding: 30px 0;
+            text-align: center;
+        }
+
+        footer p {
+            margin-bottom: 10px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 32px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .nav-links {
+                display: none;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Beca Benito Juárez</div>
+                <div class="nav-links">
+                    <a href="#consulta">Consulta Estatus</a>
+                    <a href="#requisitos">Requisitos</a>
+                    <a href="#pagos">Pagos</a>
+                    <a href="#faq">Preguntas Frecuentes</a>
+                </div>
+            </nav>
+
+            <!-- Hero Section -->
+            <section class="hero">
+                <h1>Consulta el Estatus de tu Beca Benito Juárez</h1>
+                <p>Verifica si has sido seleccionado para recibir el apoyo económico del programa de becas. Revisa fechas de pago y requisitos.</p>
+                <a href="#consulta" class="btn">Consultar Ahora</a>
+            </section>
+        </div>
+    </header>
+
+    <!-- Consulta Estatus Section -->
+    <section id="consulta" class="section">
+        <div class="container">
+            <h2 class="section-title">¿Cómo Consultar tu Estatus?</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1588072432836-e10032774350?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Consulta en Línea">
+                    <h3>Consulta en Línea</h3>
+                    <p>Revisa el <a href="https://buscadorstatus.com/" style="color: #006847; font-weight: bold;">estatus beca Benito Juárez</a> ingresando tu CURP y otros datos requeridos.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="App Móvil">
+                    <h3>App Móvil</h3>
+                    <p>Descarga la aplicación oficial para recibir notificaciones sobre tu beca.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Centros de Apoyo">
+                    <h3>Centros de Apoyo</h3>
+                    <p>Visita las oficinas autorizadas para asistencia personalizada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Requisitos Section -->
+    <section id="requisitos" class="section" style="background: #f1f8f5;">
+        <div class="container">
+            <h2 class="section-title">Requisitos para la Beca</h2>
+            <div class="features">
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Documentación">
+                    <h3>Documentación</h3>
+                    <p>CURP, comprobante de estudios, identificación oficial y más.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Estudios Vigentes">
+                    <h3>Estudios Vigentes</h3>
+                    <p>Debes estar inscrito en una institución educativa pública.</p>
+                </div>
+
+                <div class="feature-card">
+                    <img src="https://images.unsplash.com/photo-1571260898933-5f5ba0a5d4f5?ixlib=rb-1.2.1&auto=format&fit=crop&w=600&q=80" alt="Situación Económica">
+                    <h3>Situación Económica</h3>
+                    <p>Prioridad a estudiantes en condiciones vulnerables.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="section faq">
+        <div class="container">
+            <h2 class="section-title">Preguntas Frecuentes</h2>
+            <div class="faq-item">
+                <h3>¿Cuándo se deposita la beca?</h3>
+                <p>Los pagos se realizan bimestralmente. Consulta el calendario oficial.</p>
+            </div>
+            <div class="faq-item">
+                <h3>¿Qué hago si no me aparece mi beca?</h3>
+                <p>Verifica que tus datos sean correctos o visita un centro de atención.</p>
+            </div>
+            <div class="faq-item">
+                <h3>¿Puedo renovar mi beca?</h3>
+                <p>Sí, siempre y cuando cumplas con los requisitos académicos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>© 2023 Beca Benito Juárez - Todos los derechos reservados.</p>
+            <p>Este sitio no es oficial. Consulta fuentes gubernamentales para información precisa.</p>
+        </div>
+    </footer>
+</body>
+</html>
